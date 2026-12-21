@@ -7,7 +7,7 @@ En este repositorio demostraré cómo el abuso de privilegios DNSAdmins en Activ
 
 Esta técnica pertenece a la fase de post-explotación, por lo que el atacante debe haber obtenido previamente acceso a la infraestructura y contar con credenciales de un usuario que pertenezca al grupo DNSAdmins en Active Directory (pero solo con el acceso, se pueden hacer muchas cosas) :) .
 
-## Enumeracion y Descubrimiento del Permiso 
+## Enumeración y Descubrimiento del Permiso 
 Una vez obtenido acceso a la infraestructura, nos toca enumerar, para darnos cuenta de que alcance tenemos y hasta donde podemos vulnerar la infraestructura. 
 
 Enumerar la lista de grupos, incluyendo grupos locales:
