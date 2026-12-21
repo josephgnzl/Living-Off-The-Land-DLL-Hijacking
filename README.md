@@ -1,2 +1,4 @@
-# Living-Off-The-Land-DLL-Hijacking
-En este repositorio documento, desde una perspectiva técnica, procesos de escalación de privilegios en entornos Windows mediante la aplicación de tácticas y técnicas modernas de Red Team. 
+# ¿Que es LOTL? 
+Living off the Land es una técnica que consiste en aprovechar herramientas y funcionalidades legítimas del propio sistema operativo para ejecutar acciones ofensivas sin depender de herramientas externas.
+
+En este repositorio demostraré cómo el abuso de privilegios DNSAdmins en Active Directory puede permitir la modificación de la configuración del servicio DNS y facilitar técnicas como DLL Hijacking.
